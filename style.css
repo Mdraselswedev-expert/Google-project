@@ -1,0 +1,150 @@
+body{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+section{
+    position:relative;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+section header{
+   position:absolute;
+   top:0;
+   width:100%;
+   display:flex;
+   justify-content:end;
+   align-items:center;
+}
+section header ul{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+section header ul li{
+    list-style:none;
+    margin-left:20px;
+    margin-right:2px;
+}
+section header ul li a{
+    color:gray;
+    text-decoration:none;
+    font-size:13px;
+}
+section header ul li button{
+    background:#4584ef;
+    border:none;
+    outline:none;
+    padding:8px 14px;
+    color:#fff;
+    font-size:14px;
+    font-weight:bold;
+    border-radius:3px;
+    cursor:pointer;
+}
+section .main{
+    width:100%;
+    margin-top:500px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+section .main .searchbox{
+    position:relative;
+    width:80%;
+    margin-top:20px;
+}
+section .main .searchbox .search{
+    width:100%;
+    padding:13px;
+    padding-left:60px;
+    padding-right:45px;
+    border-radius:30px;
+    outline:none;
+    font-size:16px;
+    font-weight:bold;
+}
+section .main .searchbox .icon{
+    position:absolute;
+    top:0;
+    width:85%;
+    padding:18px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    pointer-events: none;
+}
+section .main .buttons{
+    margin-top:20px;
+}
+section .main .buttons button{
+    margin:0 5px;
+    padding:12px 20px;
+    font-size:14px;
+    color:gray;
+    border:none;
+    cursor:pointer;
+    border-radius:1px solid transparent;
+    outline:none;
+}
+section .main .buttons button:hover{
+   border-radius:1px solid;
+}
+section .main .lang{
+    margin-top:20px;
+}
+.footer{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    background:gray;
+    opacity:0.5;
+}
+.footer .row{
+    display:flex;
+    justify-content:space-between;
+}
+.footer .row ul{
+    display:flex;
+}
+.footer .row ul li{
+    list-style:none;
+}
+.footer .row ul li a{
+    text-decoration:none;
+    font-size:14px;
+    color:white;
+    margin-right:25px;
+}
+/* Mobile view */
+@media (max-width:768px){
+  
+section .main{
+    margin-top:150px;
+   }
+.footer .row ul{
+
+    display:block;
+   }
+section header ul li button{
+    background:tomato;
+}
+section header ul li{
+    margin-left:6px;
+    
+    
+/* Deckstop view  */
+@media (min-width:1024px){
+    
+}
+
+/* Tablet view */
+@media (min-width:769px) and (max-width:1023px){
+ 
+section header ul li button{
+   background-color:blue;
+}
